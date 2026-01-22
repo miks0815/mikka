@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Love ✨</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div id="login">
+    <div class="login-box">
+      <h2>🔒 Secret Access</h2>
+      <p>hulaan mo yung magic word bebiii</p>
+      <input type="password" id="password" placeholder="alam mo yan, lagay mo here" />
+      <button onclick="checkPassword()">Click mo to hehe</button>
+      <p id="error" style="color:red;"></p>
+    </div>
+  </div>
+
+  <!-- MAIN SITE -->
+  <div id="main">
+    <header>
+      <h1>For My Wifeyyy ✨</h1>
+      <nav>
+        <a onclick="showSection('home')">Home</a>
+        <a onclick="showSection('pictures')">Pictures</a>
+        <a onclick="showSection('message')">Message</a>
+        <a onclick="showSection('music')">Music</a>
+      </nav>
+    </header>
+
+    <section id="home" class="section active">
+      <h2>Welcome, Asawa ko 🌸</h2>
+      <div class="card">
+        Iloveyouusomuchh alam mo yan, Sana magustuhan mo to love 💖
+      </div>
+    </section>
+
+    <section id="pictures" class="section">
+      <h2>Maganda kong bebiii 📸</h2>
+      <div class="gallery">
+        <img src="cute.jpg">
+        <img src="cutee.jpg">
+        <img src="cuteee.jpg">
+        <img src="peyt.jpg">
+        <img src="peytt.jpg">
+        <img src="peyttt.jpg">
+      </div>
+    </section>
+
+    <section id="message" class="section">
+      <h2>My Message 💌</h2>
+      <div class="card">
+        My love,<br><br>
+        Mahal na mahal kita sobra ❤️
+      </div>
+    </section>
+
+    <section id="music" class="section">
+      <h2>Song 🎶</h2>
+      <div class="card">
+        <audio id="bgMusic" controls loop>
+          <source src="palagi.mp3" type="audio/mpeg">
+        </audio>
+        <p>basta pakinggan mo nalang tong kanta hehe 💖</p>
+      </div>
+    </section>
+
+    <footer>
+      Iloveyouusomuchh Asawa ko 💖
+    </footer>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
